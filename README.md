@@ -34,3 +34,4 @@ Python, pandas, NumPy, Matplotlib, Seaborn e GeoPandas, em um notebook no Google
 ## Fonte dos dados
 
 - Dataset de e-commerce: Amazon E-commerce Marketplace Dataset https://www.kaggle.com/datasets/tundesundayadebayo/amazon-e-commerce-marketplace-dataset
+- Limites geográficos das regiões: Open Geography Portal, Office for National Statistics (ONS) https://geoportal.statistics.gov.uk/
